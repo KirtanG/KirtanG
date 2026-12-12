@@ -1,19 +1,37 @@
-# <img src="https://iam-weijie.github.io/wave/hand-emoji.svg" alt="Animated Emoji" width="50" height="50">  Hey there, Nice to meet you
-<div align="justify">
-I’m an AI/ML Engineer who likes building things end-to-end — not just models, but actual systems that work in the real world. I’ve worked across the spectrum: classical ML when it gets the job done, and LLMs or agents when the problem actually needs them.
+# <img src="https://iam-weijie.github.io/wave/hand-emoji.svg" alt="Animated Emoji" width="50" height="50">  Hey there, I'm Kirtan. Nice to meet you
+**AI Engineer · Platform Engineering · Applied ML**
 
-I don’t really care about hype. I care about what works. Sometimes that’s a clean XGBoost pipeline. Sometimes it’s a messy LLM system you have to carefully control so it doesn’t fall apart.
+I'm an AI Engineer who enjoys building things end-to-end — not just models, but the software systems around them. My work spans applied machine learning, LLM-powered applications, and backend engineering. I enjoy working across the stack, from experimenting with models to building the APIs, integrations, and infrastructure that make them useful in the real world.
 
-Lately, I’ve been spending more time on systems that deal with language — building things that can read, reason, and respond in a way that feels useful (not just impressive demos).
+I don't really care about hype. I care about what works. Sometimes that's a well-engineered XGBoost pipeline. Sometimes it's an LLM-powered system with retrieval, agents, and carefully designed workflows. The interesting part is understanding the problem, choosing the right approach, and making the whole thing work reliably.
+
+I've spent quite some time exploring systems that work with language - from NLP and retrieval pipelines to conversational and real-time voice AI. I'm particularly interested in how these systems interact with the rest of the software ecosystem, rather than treating AI as an isolated component.
 
 Outside of code, I tend to go down rabbit holes.
 
-I like breaking down AI papers to understand what’s actually new vs what’s just repackaged. I also spend time reading about geopolitics — mostly because complex systems fascinate me, whether they’re models or the real world.
+I enjoy breaking down AI research papers to understand what's actually new versus what's just repackaged. I also spend time reading about geopolitics - mostly because complex systems fascinate me, whether they're models or the real world.
 
-And yeah, LeetCode is my version of a daily workout. Some people lift weights, I debug edge cases.
+And yeah, LeetCode is still my version of a daily workout. Some people lift weights; I debug edge cases.
 
-I’ve also been learning Russian (slowly 😅). It’s frustrating, but it makes you appreciate how nuanced language really is — something I keep bumping into while working on NLP problems.
-</div>
+I've also been learning Russian (slowly 😅). It's a frustrating but interesting journey, and it makes you appreciate just how nuanced language really is.
+
+## What I Work On
+
+01. **Machine Learning & Data Science**
+
+    From classical machine learning and statistical methods to deep learning, NLP, computer vision and data-driven problem solving.
+
+02. **Generative AI & Intelligent Systems**
+
+    LLM applications, retrieval-augmented generation, AI agents, conversational systems and voice interfaces. Exploring how these technologies can be used to build useful, reliable applications.
+
+03. **Software & Backend Engineering**
+
+    Backend architecture, API development, asynchronous programming, databases, distributed systems and building software that scales beyond a prototype.
+
+04. **Cloud & Systems Infrastructure**
+
+    Cloud computing, containerization, deployment workflows, system observability, messaging systems and the infrastructure behind modern applications.
 
 ## My Tech Stack
 ### 🖥️ Programming Languages 
@@ -116,7 +134,7 @@ I’ve also been learning Russian (slowly 😅). It’s frustrating, but it make
 
 
 <a href="mailto:kirtangoswami97@gmail.com" style="color: inherit; text-decoration: none;">
-    <img src="./icons/mail.svg" width="75" height="75" alt="mail">&nbsp;
+    <img src="./icons/gmail.svg" width="75" height="75" alt="mail">&nbsp;
 </a>
 <a href="http://www.linkedin.com/in/kirtan-goswami" style="color: inherit; text-decoration: none;">
     <img src="./icons/linkedin.svg" width="75" height="75" alt="html">&nbsp
