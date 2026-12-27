@@ -33,6 +33,60 @@ I've also been learning Russian (slowly 😅). It's a frustrating but interestin
 
     Cloud computing, containerization, deployment workflows, system observability, messaging systems and the infrastructure behind modern applications.
 
+## Selected Work
+
+### Professional Experience
+
+#### Conversational AI & Backend Systems
+
+Contributed to the development of conversational AI applications and their supporting backend infrastructure, with an emphasis on real-time interactions, asynchronous processing and scalable service integrations.
+
+- **Backend Platform Development:** Developed features for a multi-tenant conversational platform using FastAPI, PostgreSQL and Redis, supporting lead management,third party integration (CRM-ERPs) and voice-agent workflows.
+- **Real-time Voice AI:** Built voice-agent applications using Pipecat, Sarvam STT/TTS and Gemini Live, integrating real-time speech processing, LLM interactions and WebSocket-based communication.
+- **Asynchronous Processing:** Implemented event-driven data flows using Redis Streams and PostgreSQL, handling conversation-related processing and persistence.
+- **Cloud Integration:** Worked with AWS services including ECS, Fargate, RDS, S3 and supporting infrastructure for application deployment and conversation recording storage.
+
+**Technologies:** Python · FastAPI · Pipecat · Sarvam AI · Gemini Live · PostgreSQL · Redis · AWS · Docker
+
+#### Appointment Management System
+
+Worked on an appointment management and automation system that connected scheduling workflows with external communication services.
+
+- **Workflow Automation:** Developed automated appointment workflows using n8n.
+- **Calendar Integration:** Integrated Google Calendar to manage appointment scheduling and availability.
+- **Messaging Integration:** Connected WhatsApp APIs to support appointment-related communication and notifications.
+- **Human-in-the-Loop:** Implemented Human in the Loop for the system such that a human can take over in the event agent isn't able to process the query. 
+
+**Technologies:** n8n · Google Calendar API · WhatsApp API · Redis
+
+#### Additional Contribution
+
+**Docker Build-Time Optimization**
+
+Contributed to a cross-team effort to improve Docker image build performance, helping reduce build times from approximately **12 minutes to 3–5 minutes**.
+
+### Personal Projects
+
+### ModernBERT — IT Support Ticket Triage
+
+[**Ticket Triage**](https://github.com/KirtanG/Ticket_Triage)
+
+Fine-tuned ModernBERT for 8-class IT support ticket classification, covering the training pipeline through to API deployment. Exported the model to FP16 ONNX for CPU inference, reducing memory requirements by 2× without sacrificing accuracy.
+
+Built a FastAPI inference service with single and batch prediction endpoints, alongside a Gradio interface. Experiment tracking and model evaluation were handled through MLflow and DagsHub.
+
+**Technologies:** Python · PyTorch · Hugging Face Transformers · ModernBERT · ONNX Runtime · FastAPI · MLflow · Docker
+
+### Credit Card Fraud Detection API
+
+[**Credit Card Fraud Detection API**](https://github.com/KirtanG/Credit_Card_Fraud_Detection_API)
+
+Developed an XGBoost-based fraud detection system for a highly imbalanced transaction dataset, using SMOTE to address minority-class representation. Built a FastAPI service for individual and batch inference, with preprocessing artifacts and model loading managed through the application lifecycle.
+
+Includes versioned REST endpoints, input validation, health monitoring, and a lightweight web interface for interacting with the model.
+
+**Technologies:** Python · XGBoost · Scikit-learn · SMOTE · FastAPI · Pandas · Docker
+
 ## My Tech Stack
 ### 🖥️ Programming Languages 
 <div style="display: flex;">
