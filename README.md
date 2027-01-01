@@ -87,98 +87,64 @@ Includes versioned REST endpoints, input validation, health monitoring, and a li
 
 **Technologies:** Python · XGBoost · Scikit-learn · SMOTE · FastAPI · Pandas · Docker
 
-## My Tech Stack
-### 🖥️ Programming Languages 
-<div style="display: flex;">
-    <img src="./icons/python.svg" width="75" height="75" alt="python">&nbsp;
-    <img src="./icons/cpp.svg" width="75" height="75" alt="cpp">&nbsp;
-    <img src="./icons/javascript.svg" width="75" height="75" alt="javascript">
+## Technical Toolkit
 
-</div>  
-
-<hr/>
-
-### 🐍 Python Libraries & Frameworks
-- #### Data Manipulation
-    <div style="display: flex;">
-        <img src="./icons/numpy.svg" width="75" height="75" alt="numpy">
-        <img src="./icons/pandas.svg" width="75" height="75" alt="pandas">
-    </div>
-
-- #### Data Visualisation
-    <div style="display: flex;">
-        <img src="./icons/matplotlib.svg" width="75" height="75" alt="matplotlib">&nbsp;
-        <img src="./icons/seaborn.svg" width="75" height="75" alt="seaborn" >
-    </div>
-
-- #### Classical Machine Learning
-    <div style="display: flex;">
-        <img src="./icons/sklearn.svg" width="75" height="75" alt="sklearn" >&nbsp;
-        <img src="./icons/xgb.png" width="75" height="75"  alt="xgboost" >
-    </div>
-
-- #### Deep Learning 
-   <div style="display: flex;">
-        <img src="./icons/pytorch.svg" width="75" height="75" alt="pytorch">
-        <img src="./icons/tensorFlow.svg" height="75" alt="tensorflow">&nbsp;
-        <img src="./icons/keras.svg" width="75" height="75" alt="keras">
-   </div>
-
-- #### REST API Frameworks
-    <div style="display: flex;">
-        <img src="./icons/fastapi.svg" width="75" height="75" alt="fastapi">&nbsp;&nbsp;
-        <img src="./icons/flask.svg" width="75" height="75" alt="flask">
-    </div>
-
-- #### Generative AI Frameworks
-    <div style="display: flex;">
-        <img src="./icons/langchain.svg" width="100" height="100" alt="langchain">&nbsp;
-        <img src="./icons/langgraph.svg" width="100" height="100" alt="langchain">&nbsp;
-        <img src="./icons/langsmith.svg" width="100" height="100" alt="langchain">
-    </div>    
-
-<hr/>
-
-### 💾 Databases & Caching
-<div style="display: flex;">
-    <img src="./icons/postgresql.svg" width="75" height="75" alt="postgresql" >
-    <img src="./icons/redis.svg"  height="75" alt="redis" >
-    <img src="./icons/mongodb.svg" height="75" alt="mongodb" >
-    <img src="./icons/qdrant.svg" height="75" alt="qdrant" >
-</div>
-<hr/>
-
-### 📨 Message Broker
-<div style="display: flex;">
-    <img src="./icons/rabbitmq.svg" width="75" height="75" alt="rabbitmq">
-</div>
-<hr/>
-
-### 🧰 Version Control
-<div style="display: flex;">
-    <img src="./icons/git.svg" width="75" height="75" alt="git">
-    <img src="./icons/github.svg" width="75" height="75" alt="github" >
-</div>
-
-<hr/>
-
-
-### 🔨 IDE 
-<div style="display: flex;">
-    <img src="./icons/vs_code.svg" width="75" height="75" alt="vscode">
-    <img src="./icons/jupyter.svg" width="75" height="75" alt="jupyter" >
-</div>
-
-<hr/>
-
-### 🌐 UI & Integration
-
-<div style="display: flex;">
-    <img src="./icons/gradio.svg" width="75" height="75" alt="bootstrap">&nbsp;
-    <img src="./icons/html5.svg" width="75" height="75" alt="html">&nbsp;
-    <img src="./icons/css3.svg" width="75" height="75" alt="css">&nbsp;
-    <img src="./icons/bootstrap.svg" width="75" height="75" alt="bootstrap">&nbsp;
-</div>
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <h3>01 · Languages</h3>
+      <img src="./icons/python.svg" width="56" alt="Python">
+      <img src="./icons/cpp.svg" width="56" alt="C++">
+      <img src="./icons/javascript.svg" width="56" alt="JavaScript">
+    </td>
+    <td align="center" valign="top" width="50%">
+      <h3>02 · Machine Learning</h3>
+      <img src="./icons/numpy.svg" width="56" alt="NumPy">
+      <img src="./icons/pandas.svg" width="56" alt="Pandas">
+      <img src="./icons/matplotlib.svg" width="56" alt="Matplotlib">
+      <img src="./icons/seaborn.svg" width="56" alt="Seaborn">
+      <img src="./icons/sklearn.svg" width="56" alt="Scikit-learn">
+      <img src="./icons/xgb.svg" width="56" alt="XGBoost">
+      <img src="./icons/pytorch.svg" width="56" alt="PyTorch">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <h3>03 · Generative AI</h3>
+      <img src="./icons/langchain.svg" width="56" alt="LangChain">
+      <img src="./icons/langgraph.svg" width="56" alt="LangGraph">
+      <img src="./icons/langsmith.svg" width="56" alt="LangSmith">
+      <img src="./icons/qdrant.svg" width="56" alt="Qdrant">
+    </td>
+    <td align="center" valign="top" width="50%">
+      <h3>04 · Backend</h3>
+      <img src="./icons/fastapi.svg" width="56" alt="FastAPI">
+      <img src="./icons/flask.svg" width="56" alt="Flask">
+      <img src="./icons/gradio.svg" width="56" alt="Gradio">
+      <img src="./icons/html5.svg" width="56" alt="HTML5">
+      <img src="./icons/css3.svg" width="56" alt="CSS3">
+      <img src="./icons/bootstrap.svg" width="56" alt="Bootstrap">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <h3>05 · Data &amp; Messaging</h3>
+      <img src="./icons/postgresql.svg" width="56" alt="PostgreSQL">
+      <img src="./icons/mongodb.svg" width="56" alt="MongoDB">
+      <img src="./icons/redis.svg" width="56" alt="Redis">
+      <img src="./icons/rabbitmq.svg" width="56" alt="RabbitMQ">
+    </td>
+    <td align="center" valign="top" width="50%">
+      <h3>06 · Infrastructure</h3>
+      <img src="./icons/linux.svg" width="56" alt="Linux">
+      <img src="./icons/docker.svg" width="56" alt="Docker">
+      <img src="./icons/git.svg" width="56" alt="Git">
+      <img src="./icons/github.svg" width="56" alt="GitHub">
+      <img src="./icons/vs_code.svg" width="56" alt="VS Code">
+      <img src="./icons/jupyter.svg" width="56" alt="Jupyter">
+    </td>
+  </tr>
+</table>
 
 <hr/>
 
